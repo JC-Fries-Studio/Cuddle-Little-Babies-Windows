@@ -1,9 +1,14 @@
 # Cuddle Little Babies for Windows
 
-Cuddle Little Babies is an audio baby care game made for blind players. You
-care for baby Betsy: feed her, bathe her, dress her, play with her and take
+Cuddle Little Babies is an audio baby care game made for blind players. There
+are no graphics: everything is sound, spoken and placed around you. You care
+for the baby you name: feed her, bathe her, dress her, play with her and take
 her to the park. Everything is played with the keyboard and spoken aloud,
 through NVDA when it is running or the Windows voice when it is not.
+
+A new game starts by asking for your baby's name. Type it and press Enter,
+and the game calls her that from then on; press Enter on its own and she is
+called Betsy.
 
 This repository holds the game releases only (the downloads), not the source
 code.
